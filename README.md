@@ -17,7 +17,7 @@
       Go · Python · TypeScript · Rust · C++
 ╭─  moon9t@eclipse  ~/iris  ‹main›
 ╰─❯ ./iris --status
-      [■■■■■■□□□□] 62% — building
+      [■■■■■■■■□□] 86% — building
 ```
 
 ---
